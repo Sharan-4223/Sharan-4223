@@ -168,7 +168,7 @@ TrafficSmart uses low-cost lane sensors and an ESP32 to:
 <p align="center">
   ⭐ Thank you for visiting my GitHub profile!
    <!-- Profile Visitor Counter -->
-  <a href="https://github.com/Mohinth-P-S">
-    <img src="https://komarev.com/ghpvc/?username=Mohinth-P-S&label=Profile%20Views&color=7aa2f7&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/Sharan-4223">
+    <img src="https://komarev.com/ghpvc/?username=Sharan-4223&label=Profile%20Views&color=7aa2f7&style=flat-square" alt="Profile Views" />
   </a>
 </p>
