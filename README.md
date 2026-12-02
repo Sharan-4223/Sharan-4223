@@ -122,7 +122,7 @@ TrafficSmart uses low-cost lane sensors and an ESP32 to:
 
 <div align="center">
   <!-- Profile Stats & Top Languages -->
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Sharan-4223&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mohinth's GitHub Stats" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Sharan-4223&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sharan's GitHub Stats" height="175" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Sharan-4223&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" />
 </div>
 
